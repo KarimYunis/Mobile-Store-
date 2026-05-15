@@ -1,0 +1,1026 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.head{
+    width: 100%;
+    height: 55px;
+    padding: 20px;
+    position: fixed;
+    z-index: 30;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 191, 255,0.7);
+}
+.head-search{
+    margin-top: -4px;
+}
+.head-input{
+    border: 0;
+    height: 25px;
+    border-radius: 10px;
+    margin-left: 15px;
+
+    padding-left: 30px; /* when i give input  padding it shifts the starting place if writing  */
+
+}
+.head-search-icon{
+    float: left;
+    position: absolute;
+    top: 21px;
+    left: 67px;
+    
+}
+.head-home-icon{
+    font-size: larger;
+    color: white;
+}
+
+.head-ul{
+    list-style-type: none;
+    float: right;
+    margin-top:-24px;
+    margin-right: 20px;
+}
+
+.head-ul li {
+    display: inline-block;
+    margin-left: 30px;
+    position: relative;
+}
+
+.head-ul li::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 4px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.head-ul li:hover::after {
+    width: 100%;
+}
+
+.head-ul li a{
+    text-decoration: none;
+    text-transform: capitalize;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: white;
+}
+
+.slide{
+    width:  60px;
+    height: 5px;
+    float: right;
+    margin-top: -3px;
+    border-radius: 4px;
+    background-color: green;
+}
+
+
+
+
+
+
+
+
+
+
+.main-container{
+    background-image: url(../MobilePhotos/arnel-hasanovic-4oWSXdeAS2g-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-size:cover ;
+    background-attachment: fixed;
+    background-position: center;
+
+    width: 100%;
+    height: 100vh; /* استفد هنا ان لازم تكون vh عشان overlay works*/
+    position: relative;
+}
+
+.main-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.5);
+
+}
+.main-hero{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+
+    text-align: center;
+}
+.main-hero h2{
+    text-transform: uppercase;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 50px;
+    padding: 10px;
+    color: white;
+}
+.main-hero small{
+    letter-spacing: 2px;
+    word-spacing: 3px;
+    color: rgb(202, 202, 202);
+}
+.main-buttons {
+    padding: 10px;
+}
+.main-buttons button {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 15px;
+    border: 0;
+    text-transform: capitalize;
+}
+.main-buttons button:hover{
+    opacity: 0.6;
+}
+.main-buttons .btn2{
+    background-color: rgb(0, 191, 255);
+    color: white;
+}
+/*/////////////////////////////////// 2nd section //////////////////////////////////////*/
+
+.website{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+}
+.website-container h2{
+    margin-top: 50px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: capitalize;
+    font-weight: 900;
+    padding: 10px
+}
+.website-underline{
+    margin: auto;
+    width: 100px;
+    height: 2px;
+    background-color:rgb(3, 174, 247) ;
+}
+.website-container{
+    width: 100%;
+}
+.website-parent{
+    width: 1200px;
+    height: 400px;
+    margin: 40px auto;
+    overflow: auto;
+}
+.website-parent div{
+    width: 300px;
+    height: 250px;
+    border: 2px solid rgba(2, 128, 224, 0.733);
+    border-radius: 20px;
+    float: left;
+    text-align: center;
+}
+.website-parent .card2{
+    margin: 0px 150px;
+}
+
+.website-parent .card{
+    text-transform: capitalize;
+    position: relative;
+}
+
+.website-parent .card .icon{
+    padding: 10px;
+    font-size: 40px;
+    color: rgba(2, 128, 224, 0.733);
+}
+.website-parent .card h2{
+    margin-top: 0px; 
+}
+.website-parent .card p{
+    padding: 20px;
+}
+.website-parent .card a{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 800;
+    color:rgb(3, 174, 247) ;
+}
+
+.website-parent .card::after{
+    content: "";
+    width: 0;
+    height: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgb(21, 166, 244);
+    border-radius: 20px;
+    opacity: 0.3;
+    pointer-events: none;
+}
+.website-parent .card:hover::after{
+    width: 100%;
+    height: 100%;
+    transition: 1s;
+    border-radius:20px ;
+}
+
+/*//////////////////////////////////// 3rd section ////////////////////////////////////////////////*/
+
+.featured{
+    width: 100%;
+    height: 100vh;
+    background-color:rgb(176, 235, 250);
+}
+.featured-container{
+    width: 100%;
+}
+.featured-container h2{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: capitalize;
+    font-weight: 900;
+    font-size: 30px;
+    padding-top: 50px;
+}
+.featured-underline{
+    margin: auto;
+    width: 100px;
+    height: 2px;
+    background-color:rgb(3, 174, 247) ;
+    margin-top: 5px;
+}
+.featured-parent{
+    width: 960px;
+    height: 540px;
+    overflow: auto;
+    margin: 70px auto;
+}
+.featured-item{
+    width: 300px;
+    height: 250px;
+    float: left;
+    position: relative;
+    background-color: aquamarine;
+}
+.featured-parent .item2 ,
+.featured-parent .item5{
+    margin: 0px 20px;
+}
+.featured-parent .lower{
+    margin-top: 270px;
+}
+.featured-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+
+    text-align: center;
+    visibility: hidden;
+
+}
+
+.featured-item:hover .featured-overlay{
+    visibility: visible;
+}
+
+.featured-overlay h2{
+    color: rgb(198, 197, 197);
+    margin-top: -20px;
+    text-transform: uppercase;
+}
+.featured-overlay p{
+    padding: 10px;
+    color: white;
+    font-size: large;
+    margin: 10px 0px;
+    font-size: 25px;
+    font-weight: 700;
+}
+.featured-overlay .icon{
+    background-color: gray;
+    color: black;
+    padding: 5px;
+    border-radius: 3px;
+    margin:  10px 0px;
+}
+
+/*//////////////////////////////// section 4 ///////////////////////////////////*/
+
+
+.offer{
+    width: 100%;
+    height: 100vh;
+    background-color:rgb(240, 240, 240);
+}
+.offer-container h2{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: capitalize;
+    font-weight: 900;
+    font-size: 40px;
+    padding-top: 50px;
+}
+.offer-container .underline{
+    margin: auto;
+    width: 100px;
+    height: 2px;
+    margin-top: 5px;
+    background-color:rgb(3, 174, 247) ;
+}
+.offer-container{
+    width: 100%;
+}
+.offer-parent{
+    width: 940px;
+    overflow: auto;
+    margin: 70px auto;
+}
+.offer-item{
+    width: 300px;
+    height: 250px;
+    float: left;
+    border: 3px solid rgb(3, 174, 247);
+    border-radius: 10px;
+
+    overflow: auto;
+    position: relative;
+}
+
+.offer-item::after{
+    content: "";
+
+    width: 0px;
+    height: 0px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgb(3, 174, 247);
+    border-radius: 10px;
+    opacity: 0.3;
+}
+
+.offer-item:hover::after{
+    width: 100%;
+    height: 100%;
+    transition: 0.7s;
+}
+
+.offer-parent .item2 ,
+.offer-parent .item5{
+    margin: 0px 20px;
+}
+.offer-parent .lower{
+    margin-top: 270px;
+}
+
+.offer-item .info{
+    width: 40px;
+    float: left;
+}
+.offer-item .left-content .icon{
+    padding: 10px;
+    font-size: 40px;
+    color:rgb(0, 157, 255);
+
+}
+.offer-item .right-content h3{
+    padding: 10px;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.offer-item:hover .right-content h3{
+    color: rgb(3, 174, 247);
+    /* transition: 0.7s; */
+}
+.offer-item .right-content p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: gray;
+    margin-top: 6px ;
+}
+.offer-item:hover .right-content p{
+    color: black;
+    /* transition: 0.7s; */
+}
+.offer-item .left-content{
+}
+.offer-item .right-content{
+    width: 200px;
+}
+/*////////////////////////////////section 5//////////////////////////////////////////*/
+
+.choose{
+    width: 100%;
+    height: 100vh;
+    background-color:rgb(240, 240, 240);
+}
+.choose-container{
+    width: 100%;
+}
+.choose-parent{
+    width: 80%;
+    height: 700px;
+    margin: auto;
+    overflow: auto;
+}
+.choose-parent .item{
+    float: left;
+    margin-top: 100px;
+}
+.choose-left{
+    width: 60%;
+    height: 600px;
+}
+.choose-right{
+    width: 30%;
+    height: 600px;
+    margin-left: 10%;
+}
+.choose-left h2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+}
+.choose-underline{
+    width: 80px;
+    height: 2px;
+    background-color:rgb(3, 174, 247) ;
+    margin-top: 10px;
+}
+.choose-left .describe{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: block;
+    margin-top: 40px;
+    color: rgb(140, 140, 140);
+}
+.choose-left p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;
+    margin-top: 30px;
+    color: rgb(94, 94, 94);
+}
+.choose-left .icon{
+    color:rgb(3, 174, 247);
+    padding: 5px;
+}
+.choose-image{
+    width: 100%;
+    height: 560px;
+    overflow: hidden;
+}
+.choose-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.content .child{
+    width:80px;
+    height: 30px;
+    margin: auto;
+    margin-top: 10px;
+    overflow: auto;
+}
+.choose-circle{
+    width:20px;
+    height: 20px;
+    float: left;
+    background-color: gray;
+    border-radius: 50%;
+}
+.choose-right .c2{
+    margin: 0px 10px;
+}
+.choose-right .c1{
+    background-color:rgb(3, 174, 247);
+}
+.choose-right .c2:hover,.choose-right .c3:hover{
+    background-color:rgb(3, 174, 247);
+}
+
+
+/* section-6    ////////////// */
+
+.awards{
+    width: 100%;
+    height: 90vh;
+    background-color:rgb(230, 229, 229);
+}
+.awards-container{
+    width: 100%;
+    margin: auto;
+}
+.awards-parent{
+    width: 100%;
+    height: 420px;
+    background-image: url(../MobilePhotos/wallpaperflare.com_wallpaper.jpg);
+    background-size: cover;
+
+    position:relative;
+    top:140px ;
+
+    overflow: auto;
+}
+.awards-parent .child{
+    width: 150px;
+    height: 150px;
+    float: left;
+    margin: 160px 0 0 160px ;
+
+    text-align: center;
+}
+.awards-parent .child1{
+    margin-left: 300px;
+}
+
+.awards-parent .child .icon{
+    font-size: 60px;
+    color: rgb(3, 174, 247);
+}
+.awards-parent .child p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 10px;
+    color: rgb(0, 0, 0);
+    text-transform: capitalize;
+}
+
+/* section 7 /////////////////////////////////////////////////////////////////////////// */
+
+.pricing{
+    width: 100%;
+    height: 95vh;
+    background-color:rgb(240, 240, 240);
+}
+
+.pricing-header{
+    padding: 50px 0 ;
+}
+.pricing-header p{
+    color: black;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: capitalize;
+    font-size: 25px;
+    padding: 5px;
+}
+.pricing-header .underline{
+    width: 100px;
+    height: 3px;
+    background-color:  rgb(3, 174, 247);
+    margin: auto;
+}
+.pricing-container{
+    width: 100%;
+    margin: auto;
+}
+.pricing-parent{
+    width: 1020px;
+    margin: auto;
+
+    overflow: auto;
+}
+.pricing-child{
+    width: 300px;
+    height: 450px;
+    border: 2px solid rgb(3, 174, 247);
+    border-radius: 15px;
+    margin-left: 40px;
+    float: left;
+
+    position: relative;
+    text-align: center;
+}
+.pricing-child::after{
+    content:"";
+    width: 100%;
+    height: 0px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color:  rgb(3, 174, 247);
+    opacity: 0.5;
+
+    border-radius: 15px;
+    pointer-events: none;
+
+}
+.pricing-child:hover::after{
+    height: 100%;
+    transition:0.5s ;
+}
+.pricing-child div{
+    width: 110px ;
+    height: 110px ;
+    margin: auto;
+    border: 2px solid rgb(3, 174, 247); 
+    border-radius:50% ;
+}
+.pricing-child p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: capitalize;
+    font-weight: 800;
+    padding:20px ;
+    font-size: 17px;
+}
+.pricing-child .p1{
+    padding-top: 40px;
+}
+.pricing-child:hover .p1{
+    color:rgb(3, 174, 247) ;
+}
+.pricing-child button{
+    width: 200px;
+    height: 40px;
+    margin-top: 15px;
+    border: 3px solid black;
+    border-radius: 15px;
+    background-color: rgb(3, 174, 247);
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 800;
+    text-transform: capitalize;
+    font-size: 17px;
+}
+.pricing-child .circle h2{
+    padding-top: 10px;
+}
+
+/* /////////////////////// sec 8  */
+
+.market{
+    width: 100%;
+    height: 90vh;
+    background-color:rgb(230, 229, 229);
+}
+.market-container{
+    width: 100%;
+    height: 100%;
+    margin: auto;
+    position: relative;
+}
+.market-parent{
+    width: 100%;
+    height: 400px;
+    background-image: url(../MobilePhotos/piqsels.com-id-szibk.jpg);
+    background-size: cover;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+
+    overflow: auto;
+    position: relative;
+}
+
+.overlay-market-parent{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.balance{
+    width: 1200px;
+    height: 100%;
+    margin: auto;
+    /* border: 2px solid blue; */
+}
+.market-child{
+    width: 45%;
+    height: 100%;
+    margin-left: 10%;
+    float: left;
+
+    /* border: 2px solid red; */
+    overflow: auto;
+    position: relative;
+}
+
+
+.market-child .info{
+    width: 50%;
+    height: 70%;
+    /* border: 2px solid blue; */
+    float: left;
+}
+.market-child .right{
+    width: 50%;
+    height: 20%;
+    /* border: 2px solid rgb(10, 255, 87); */
+    margin-top: 100px;
+
+}
+.balance .child1{
+    margin-left:0%;
+    
+}
+.market-child .below{
+    width: 100%;
+    height: 30%;
+    /* border: 2px solid green; */
+    position: absolute;
+    top: 278px;
+}
+.user-img{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 50px auto ;
+}
+.user-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.market-child  p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    padding: 10px;
+    color: white;
+    text-transform: capitalize;
+}
+
+
+/* ////////////////////////////////////////////////////// sec 9 */
+
+
+.team-container {
+    width: 80%;
+    height: 70vh;
+    margin: auto;
+}
+.team-header{
+    margin-top: 30px;
+}
+.team-header p{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    padding: 5px ;
+    text-align: center;
+}
+
+.team-underline{
+    width: 120px;
+    height: 3px;
+    border-radius: 10px;
+    background-color: rgb(3, 174, 247);
+    margin: auto;
+}
+.team-parent {
+    overflow: auto;
+    margin-top: 100px;
+}
+.team-item {
+    float: left;
+    background-color: rgb(177, 176, 176);
+    width: 30%;
+    padding: 18px 13px; 
+    text-align: center;
+}
+
+.team-item2 {
+    margin: 0px  5%;
+}
+
+.team-img {
+    background-color: rgb(178, 178, 178);
+    width: 90%;
+    margin: auto;
+    position: relative;
+}
+
+.team-img  img {
+    width: 100%;
+}
+
+.team-overlay {
+    
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+
+    visibility: hidden;
+
+}
+
+.team-item:hover  .team-overlay {
+    visibility: visible;
+
+}
+
+.team-overlay  a {
+    display: block;
+    width: 40px;
+    height: 40px;
+    background-color: rgb(0, 200, 255);
+    color: #fff;
+    font-size: 20px ;
+    margin-left: auto ;
+}
+
+.team-overlay  a  i {
+    line-height: 40px;
+
+}
+
+.team-info-title {
+    text-transform: capitalize;
+    padding: 10px 0px;
+}
+.team-info-p {
+    color: rgb(69, 69, 69);
+    text-transform: uppercase;
+}
+
+.team-item:hover  .team-info-title {
+    color: #fff;
+    transition: 2s;
+}
+
+.team-item:hover  .team-info-p {
+    color: blue;
+    transition: 2s;
+}
+
+
+
+/* /////////////////////////////////////sec ()/////////////////////////////////// */
+
+
+.specialist{
+    width: 100%;
+    height: 95vh;
+    background-color:rgb(240, 240, 240);
+}
+
+.specialist-header{
+    padding: 50px 0 ;
+}
+.specialist-header p{
+    color: black;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: capitalize;
+    font-size: 25px;
+    padding: 5px;
+}
+.specialist-header .underline{
+    width: 100px;
+    height: 3px;
+    background-color:  rgb(3, 174, 247);
+    margin: auto;
+}
+.specialist-container{
+    width: 100%;
+    margin: auto;
+}
+.specialist-parent{
+    width: 1020px;
+    margin: auto;
+
+    overflow: auto;
+}
+.specialist-child{
+    width: 300px;
+    height: 450px;
+    border: 2px solid rgb(3, 174, 247);
+    border-radius: 15px;
+    margin-left: 40px;
+    float: left;
+
+    position: relative;
+    text-align: center;
+}
+.specialist-child::after{
+    content:"";
+    width: 100%;
+    height: 0px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color:  rgb(3, 174, 247);
+    opacity: 0.5;
+
+    border-radius: 15px;
+
+    pointer-events: none; /*to make the overlay support clicks */
+
+}
+.specialist-child:hover::after{
+    height: 100%;
+    transition:0.5s ;
+}
+
+.specialist-child img{
+    margin: 20px;
+    border-radius: 10px;
+    /* padding: 20px;  why when i give it to the img the border-raduis property disabled*/  
+}
+.specialist-child .title{
+
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:  rgb(3, 174, 247);
+    font-weight: 900;
+    font-size: large;
+    text-transform: capitalize;
+    padding: 15px 0px;
+
+}
+.specialist-child .icon {
+    color:  rgb(3, 174, 247);
+    font-weight: 900;
+}
+
+.specialist-child:hover .title{
+    color: #000000;
+    transition: 1s;
+}
+.specialist-child button{
+    padding: 8px 0;
+    border:none;
+}
+.specialist-child a{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:  rgb(3, 174, 247);
+    font-weight: 900;
+    text-transform: capitalize;
+    text-decoration: none;
+}
+/* ///////////////////////////////////////////last sec/////////////////// */
+
+.lastdance{
+    width: 100%;
+    height: 60vh;
+    background-color:rgb(220, 220, 220);
+}
+.lastdance-container{
+    width: 100%;
+    height: 100%;
+    margin: auto;
+    position: relative;
+}
+
+.lastdance-parent{
+    width: 700px;
+    height: 350px;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+
+    text-align: center;
+}
+
+.lastdance-parent img{
+    border-radius: 10px;
+}
+
+
+.lastdance-parent .icon:hover{
+    color: rgb(1, 103, 147);
+}
+.lastdance-parent .icon{
+    width:60px;
+    height:60px;
+    background:rgb(3, 174, 247);
+    color:white;
+    border-radius:50%;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    font-size:40px;
+}
+
+
+
+
+
+
+
+
+
+
+
